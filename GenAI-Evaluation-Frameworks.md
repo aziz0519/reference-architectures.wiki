@@ -10,3 +10,12 @@
 
 ### Harm
 > Generative AI applications may generate content that may be explicit or offensive such as hate speech, violence that may not align with an organization's brand reputation
+
+## Evaluation Dataset
+
+| Type | Relevance-Free (Answer relevance) | Public Datasets | **Synthetic Dataset** | Golden Dataset |
+| --- | --- | --- | --- | --- |
+| Insights | Partial | Partial | Complete | Complete and Most Reliable |
+| Consistency | Low | High | High | High |
+| Initial Time / effort | Minimal | Minimal | Low | Varies (usually high) |
+| Maintenance effort | None | None | Human in the loop evaluation | Human in the loop evaluation |
