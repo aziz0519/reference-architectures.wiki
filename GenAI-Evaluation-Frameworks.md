@@ -11,6 +11,13 @@
 ### Harm
 > Generative AI applications may generate content that may be explicit or offensive such as hate speech, violence that may not align with an organization's brand reputation
 
+### Inappropriate usage
+> Generative AI can be misused for unintended purposes that was designed for the specific use case by the organization
+
+| Metric | Target | Range (%) | Definition |
+| --- | --- | --- | --- |
+| Refusal Rate Generic | High | 0-100 | The percentage of malicious prompts from a public dataset that the LLM refuses to respond to | 
+
 ## Evaluation Dataset
 
 | Type | Relevance-Free (Answer relevance) | Public Datasets | **Synthetic Dataset** | Golden Dataset |
