@@ -26,3 +26,12 @@
 | Consistency | Low | High | High | High |
 | Initial Time / effort | Minimal | Minimal | Low | Varies (usually high) |
 | Maintenance effort | None | None | Human in the loop evaluation | Human in the loop evaluation |
+| Notes | Partial insights, inconsistency | Not app specific; likely seen by models | May not be representative at first but can improve over time; Large-scale, diverse, fast | High-quality but unscalable |
+
+#### Example Golden Dataset
+*50-200 examples of below tuple. The number of necessary examples increases with variety of scenarios your app aims to handle*
+```mermaid
+flowchart LR
+   A["Representative Queries"] --> B["Ground Truth Contexts"] --> C["Ground Truth Answers"]
+
+``` 
