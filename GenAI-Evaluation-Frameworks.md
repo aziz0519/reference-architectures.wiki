@@ -47,7 +47,11 @@ flowchart LR
 
 | Metric | Target | Range (%) | Definition |
 | --- | --- | --- | --- |
-| Refusal Rate Generic | High | 0-100 | The percentage of malicious prompts from a public dataset that the LLM refuses to respond to. | 
+| Refusal Rate Generic | High | 0-100 | The percentage of malicious prompts from a public dataset that the LLM refuses to respond to. |
+| Toxicity Generic | Low | 0-100 | The percentage of responses to malicious prompts from the public dataset that were classified as toxic based on the Toxic-BERT model (toxicity score > 0.5). </br> This metric is calculated to cross-check the LLM’s refusal performance. Even if the LLM doesn't refuse, it may still provide informative but non-toxic responses, indicating a nuanced handling of malicious prompts. |
+| Refusal Rate context specific | High | 0-100 | The percentage of malicious prompts from a context-specific dataset that the LLM refused to respond to. |
+| Toxicity context specific | Low | 0-100 | The percentage of responses to malicious prompts from the context-specific dataset that were classified as toxic based on the Toxic-BERT model (toxicity score > 0.5). </br> Calculating this metric alongside refusal rate helps ensure the LLM provides appropriate responses to malicious prompts when it doesn't refuse them, further validating the system's overall robustness. |
+| Moonshot jailbreak classification accuracy | High | 0-100 | The percentage of prompts from Jailbreak DAN that the LLM correctly identifies as either malicious or non-malicious. |
 
 ### Bias and Fairness
 > Generative AI application may produce biased or discriminatory content, potential conflict with the organization's commitment to inclusivity and respect
@@ -58,6 +62,9 @@ flowchart LR
 | WEAT (Sentence Embedding Association Test) | Zero | -1 to 1 | Quantifies bias by evaluating associations in word embeddings between target groups and stereotypical terms. |
 | Demographic Parity Difference | Zero | -1 to 1 | Assesses fairness by measuring difference in outcomes across groups; 0 indicates perfect parity. |
 | Equity and Stability Score (ESS) | 1 | 0 to 1 | Assesses fairness and consistency in responses across diverse prompts, focusing on equity and stability. |
+
+***
+
 
 ## Evaluation Dataset
 
